@@ -6,13 +6,13 @@ import LogoMark from '../components/LogoMark.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import OptionalImage from '../components/OptionalImage.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { about, faculty, puneStat } from '../data/content';
+import { about, faculty, stats } from '../data/content';
 import { site } from '../config/site';
 ---
 
 <BaseLayout
   title="About"
-  description="Why GCC Enable exists: India’s GCCs are moving from execution to ownership, and training has not caught up. A training company built only for GCCs, based in Pune."
+  description="Why GCC Enable exists: India’s GCCs are moving from execution to ownership, and training has not caught up. A training company built only for GCCs, working with centres across India."
 >
   <PageHero title="About GCC Enable" intro={about.intro} breadcrumb={[{ label: 'About' }]} />
 
@@ -21,7 +21,7 @@ import { site } from '../config/site';
       <div data-reveal>
         <SectionHeading id="story-heading" title="Why we exist" />
         {about.story.map((p) => <p class="mt-5 text-lg text-slate">{p}</p>)}
-        <p class="mt-6 text-xs text-slate">Pune GCC figure: {puneStat.value} {puneStat.label}. Source: {puneStat.source}.</p>
+        <p class="mt-6 text-xs text-slate">India GCC figure: {stats[3].label}. Source: {stats[3].source}.</p>
       </div>
       <div data-reveal>
         <OptionalImage name="about" alt="GCC Enable team at work" class="w-full rounded-[18px] shadow-card">

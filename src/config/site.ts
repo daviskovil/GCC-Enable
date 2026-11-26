@@ -17,7 +17,7 @@ export const site = {
   tagline: 'Helping GCCs win their next mandate.',
   shortTagline: 'Built for GCCs. Only GCCs.',
   description:
-    'Training, upskilling and workshops built only for Global Capability Centres in India. Leadership, AI readiness, manager development and onboarding programmes from Pune.',
+    'Training, upskilling and workshops built only for Global Capability Centres in India. Leadership, AI readiness, manager development and onboarding programmes, delivered across India.',
   domain: 'gccenable.com',
   url: 'https://gccenable.com',
 

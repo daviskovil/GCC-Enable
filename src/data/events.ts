@@ -21,11 +21,11 @@ export interface GccEvent {
 export const events: GccEvent[] = [
   // PLACEHOLDER example. Replace with a real event before setting showEvents: true.
   {
-    title: 'PLACEHOLDER: Pune GCC leaders roundtable',
+    title: 'PLACEHOLDER: GCC leaders roundtable',
     date: '2026-12-10',
     time: '17:30–19:30 IST',
     type: 'Roundtable',
-    location: 'Pune',
+    location: 'PLACEHOLDER city or Online',
     description: 'PLACEHOLDER: a small, closed-door conversation for GCC site leaders on a single theme.',
     registerUrl: '',
   },

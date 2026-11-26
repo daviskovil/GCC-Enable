@@ -33,19 +33,13 @@ export const stats = [
   },
 ];
 
-export const puneStat = {
-  value: '270+',
-  label: 'Global Capability Centres (GCCs) are based in Pune',
-  source: 'KPMG–AmCham, Jun 2026',
-};
-
 export const home = {
   hero: {
     tag: 'Training for India’s Global Capability Centres',
     title: 'Helping GCCs win their next mandate.',
     subtitle:
       'Practical training and workshops that build the leaders, managers and AI-ready teams India’s Global Capability Centres (GCCs) need to take on bigger global responsibilities.',
-    trust: 'Only Global Capability Centres in India · Based in Pune',
+    trust: 'Built only for Global Capability Centres · Working across India',
   },
   problem: {
     title: 'Your mandate is growing. Is your talent model keeping up?',
@@ -133,7 +127,7 @@ export const processSteps = [
     title: 'Deliver',
     short: 'Experienced facilitators run it on-site or virtually.',
     detail:
-      'Delivered on-site in Pune or across India (Bengaluru, Hyderabad, Chennai, Mumbai, NCR), or virtually for distributed teams. Sessions are led by facilitators with hands-on global delivery experience.',
+      'Delivered on-site at your centre anywhere in India, including Bengaluru, Hyderabad, Chennai, Pune, Mumbai and Delhi NCR, or virtually for distributed teams. Sessions are led by facilitators with hands-on global delivery experience.',
     points: [
       'On-site, virtual or blended',
       'Small groups with plenty of practice',
@@ -193,7 +187,7 @@ export const faqs = [
   },
   {
     q: 'Do you deliver on-site or virtually?',
-    a: 'Both. We deliver on-site in Pune and across India, including Bengaluru, Hyderabad, Chennai, Mumbai and NCR, as well as virtually or in a blended format for distributed teams.',
+    a: 'Both. We deliver on-site at centres across India, including Bengaluru, Hyderabad, Chennai, Pune, Mumbai and Delhi NCR, as well as virtually or in a blended format for distributed teams.',
   },
   {
     q: 'What is the typical group size?',
@@ -215,7 +209,7 @@ export const about = {
   story: [
     'India’s GCCs are changing fast. Centres that were set up to execute are now expected to own products, platforms and decisions, and to lead on AI.',
     'Training has not caught up. Most catalogues were written for services firms or for corporates in general. They do not address what it means to win a mandate from HQ, run a transition, manage across time zones without escalating, or bring a services-trained lateral up to speed in a captive centre.',
-    'GCC Enable exists to close that gap. We start in Pune, home to more than 270 GCCs, and work with centres across India.',
+    'GCC Enable exists to close that gap. India now hosts more than 2,100 GCCs, from established hubs such as Bengaluru, Hyderabad, Chennai, Pune, Mumbai and Delhi NCR to fast-growing newer locations. We work with centres wherever they are.',
   ],
   mission:
     'Our mission is to help India’s Global Capability Centres build the capability to win, and keep, bigger global mandates.',
@@ -277,5 +271,5 @@ export const faculty = [
   { name: 'PLACEHOLDER Faculty name', role: 'PLACEHOLDER Area of expertise', bio: 'PLACEHOLDER: short bio.' },
 ];
 
-export const cities = ['Pune', 'Bengaluru', 'Hyderabad', 'Chennai', 'Mumbai', 'NCR', 'Other'];
+export const cities = ['Bengaluru', 'Chennai', 'Delhi NCR', 'Hyderabad', 'Kolkata', 'Mumbai', 'Pune', 'Other / multiple locations'];
 export const teamSizes = ['Under 25 people', '25–100 people', '100–250 people', '250+ people', 'Not sure yet'];
